@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dyjjwmjyh0atg"]
+
+[ext_resource type="Texture2D" uid="uid://b18ut1n4qknjx" path="res://escape_screen.jpg" id="1_wngf5"]
+
+[node name="escape_screen" type="Control" unique_id=280892801]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=1722679497]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "You escaped!"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=228309844]
+layout_mode = 0
+offset_left = -359.0
+offset_top = -20.0
+offset_right = 1624.0
+offset_bottom = 762.0
+texture = ExtResource("1_wngf5")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Timer" type="Timer" parent="." unique_id=1982238939]
+wait_time = 4.0
+one_shot = true
+autostart = true

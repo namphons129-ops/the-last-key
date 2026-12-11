@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://coi56erm35bhl"]
+
+[ext_resource type="Script" uid="uid://bvq5v1vwi6vgb" path="res://clue_item.gd" id="1_8mlqs"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ekd18"]
+radius = 50.0
+
+[node name="ClueItem" type="Area2D" unique_id=1683353695]
+collision_layer = 0
+script = ExtResource("1_8mlqs")
+clue_message = "Hootie Frutti."
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=23150820]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1438233754]
+shape = SubResource("CircleShape2D_ekd18")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

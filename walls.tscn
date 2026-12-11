@@ -1,0 +1,422 @@
+[gd_scene format=3 uid="uid://ll81th8hv1ss"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_knf8h"]
+size = Vector2(6.3199997, 0.23999977)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_22e24"]
+size = Vector2(6.42, 1.46)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qgxp6"]
+size = Vector2(2.4100008, 1.3299985)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_akb8o"]
+size = Vector2(1.444999, 2.665)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t3mf0"]
+size = Vector2(1.2224995, 2.5324998)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kejda"]
+size = Vector2(1.0512471, 1.5399992)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uqk8q"]
+size = Vector2(3.8024995, 5.4125)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_akb8o"]
+radius = 3.800003
+height = 23.399994
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6uidu"]
+size = Vector2(6.7212496, 1.4662483)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qu7as"]
+size = Vector2(1.2799984, 1.4531233)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lyuya"]
+size = Vector2(2.6800003, 1.2865592)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m7xe6"]
+size = Vector2(11.714996, 1.2649996)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5fipt"]
+size = Vector2(6.717495, 4.2925005)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j02gt"]
+size = Vector2(10.337498, 1.2649996)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_thyvg"]
+size = Vector2(9.217495, 1.4500012)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_whnp6"]
+size = Vector2(6.749999, 1.4600005)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wqmsq"]
+size = Vector2(12.86, 0.23999977)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nsnm2"]
+size = Vector2(14.34, 4.0800004)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f8kvm"]
+size = Vector2(1.6400003, 15.720001)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3hhlv"]
+size = Vector2(24.66, 0.42000115)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d88dk"]
+size = Vector2(52.010002, 0.8900009)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xxkwp"]
+size = Vector2(0.3349986, 2.8900034)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_122lf"]
+size = Vector2(0.5474994, 23.83)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fkgk1"]
+size = Vector2(0.3349986, 7.980001)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r3ryn"]
+size = Vector2(0.3874991, 5.209998)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ct8v"]
+size = Vector2(0.307495, 2.7999983)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oelu8"]
+size = Vector2(0.307495, 2.6350012)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sg3tl"]
+size = Vector2(0.35374826, 1.1999985)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0fsb4"]
+size = Vector2(6.5737495, 0.47999918)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vl5tj"]
+size = Vector2(0.307495, 5.9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_16pp4"]
+size = Vector2(0.2937507, 1.9987519)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5od4l"]
+size = Vector2(0.2937507, 3.3175035)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4himb"]
+size = Vector2(0.4800005, 7.7187533)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fv7tb"]
+size = Vector2(0.52000666, 8.999377)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1m5r5"]
+size = Vector2(0.52000666, 14.419689)
+
+[node name="walls" type="StaticBody2D" unique_id=1111338252]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=168102510]
+position = Vector2(1186, 1150)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_knf8h")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="." unique_id=493075700]
+position = Vector2(1380, 832.99994)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_knf8h")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="." unique_id=1310731705]
+position = Vector2(1825, 830.99994)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_knf8h")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D17" type="CollisionShape2D" parent="." unique_id=2013818574]
+position = Vector2(2132, 1409)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_knf8h")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="." unique_id=194779287]
+position = Vector2(1184.5, 862.5)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_22e24")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D38" type="CollisionShape2D" parent="." unique_id=1403296170]
+position = Vector2(1222.75, 930.74994)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_qgxp6")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D39" type="CollisionShape2D" parent="." unique_id=1491107437]
+position = Vector2(1060.875, 1023.375)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_akb8o")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D45" type="CollisionShape2D" parent="." unique_id=1219007132]
+position = Vector2(1508.4375, 576.6875)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_t3mf0")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D46" type="CollisionShape2D" parent="." unique_id=1890056495]
+position = Vector2(1764, 704)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_t3mf0")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D47" type="CollisionShape2D" parent="." unique_id=791712028]
+position = Vector2(1637.7188, 543.5)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_kejda")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D48" type="CollisionShape2D" parent="." unique_id=2101721255]
+position = Vector2(1765, 540)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_kejda")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D40" type="CollisionShape2D" parent="." unique_id=1562702712]
+position = Vector2(1636.9375, 1283.6875)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_uqk8q")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D49" type="CollisionShape2D" parent="." unique_id=1919337578]
+position = Vector2(1528.9999, 2625.9998)
+rotation = 1.5707964
+scale = Vector2(50, 50)
+shape = SubResource("CapsuleShape2D_akb8o")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D41" type="CollisionShape2D" parent="." unique_id=636797573]
+position = Vector2(2274.9688, 931.3437)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_6uidu")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D42" type="CollisionShape2D" parent="." unique_id=1071658787]
+position = Vector2(2147, 1631.6719)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_qu7as")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D43" type="CollisionShape2D" parent="." unique_id=231017267]
+position = Vector2(2468, 1634)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_qu7as")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D44" type="CollisionShape2D" parent="." unique_id=716297560]
+position = Vector2(2309, 1697.8359)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_lyuya")
+debug_color = Color(0.8413786, 0.35350242, 0.39439806, 0.41960785)
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="." unique_id=1599296480]
+position = Vector2(2267.125, 864)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_m7xe6")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D28" type="CollisionShape2D" parent="." unique_id=1260890266]
+position = Vector2(2718.0625, 614.6875)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_5fipt")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D16" type="CollisionShape2D" parent="." unique_id=958296613]
+position = Vector2(2307.5625, 1436)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_j02gt")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="." unique_id=1011929041]
+position = Vector2(1630.5625, 472.99994)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_thyvg")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=531062975]
+position = Vector2(1184.25, 1374.5)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_whnp6")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=767043459]
+position = Vector2(698.5, 1342)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_wqmsq")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=1112818768]
+position = Vector2(698.99994, 1216)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_wqmsq")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D33" type="CollisionShape2D" parent="." unique_id=1841158163]
+position = Vector2(64, 1600)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_wqmsq")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D31" type="CollisionShape2D" parent="." unique_id=1431221157]
+position = Vector2(32.499992, 932)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_nsnm2")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D32" type="CollisionShape2D" parent="." unique_id=428018557]
+position = Vector2(-285, 1223)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_f8kvm")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D20" type="CollisionShape2D" parent="." unique_id=964243917]
+position = Vector2(2459.5, 1792.5)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_3hhlv")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D22" type="CollisionShape2D" parent="." unique_id=1189515167]
+position = Vector2(1073.9999, 1792)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_3hhlv")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D24" type="CollisionShape2D" parent="." unique_id=146560084]
+position = Vector2(1757.75, 2948.75)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_d88dk")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="." unique_id=1292403892]
+position = Vector2(1346, 1452.9999)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_xxkwp")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="CollisionShape2D5" unique_id=1973635958]
+position = Vector2(1344.625, 1480.5)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_xxkwp")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D50" type="CollisionShape2D" parent="." unique_id=1794554917]
+position = Vector2(1347.9999, 1723.9999)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_xxkwp")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="CollisionShape2D50" unique_id=62618008]
+position = Vector2(1344.625, 1480.5)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_xxkwp")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D23" type="CollisionShape2D" parent="." unique_id=362925550]
+position = Vector2(457.68747, 2376.25)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_122lf")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D25" type="CollisionShape2D" parent="." unique_id=992092335]
+position = Vector2(3073, 2377)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_122lf")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="." unique_id=206755264]
+position = Vector2(1024, 1024.9999)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_fkgk1")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D34" type="CollisionShape2D" parent="." unique_id=420032989]
+position = Vector2(383, 1026.9999)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_fkgk1")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D35" type="CollisionShape2D" parent="." unique_id=143728233]
+position = Vector2(383.6875, 1472.7499)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_r3ryn")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="." unique_id=1895055586]
+position = Vector2(1407, 635.9999)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_fkgk1")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="." unique_id=860077881]
+position = Vector2(1854, 636)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_fkgk1")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="." unique_id=2133321071]
+position = Vector2(1982.6875, 896)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_7ct8v")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D36" type="CollisionShape2D" parent="." unique_id=1270513495]
+position = Vector2(1342, 893.125)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_oelu8")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D37" type="CollisionShape2D" parent="." unique_id=1886294634]
+position = Vector2(1339.8436, 1126)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_sg3tl")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D30" type="CollisionShape2D" parent="." unique_id=2039868153]
+position = Vector2(2725.6563, 1212)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_0fsb4")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="." unique_id=377479026]
+position = Vector2(1980.9999, 1265.5)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_vl5tj")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D18" type="CollisionShape2D" parent="." unique_id=2023395087]
+position = Vector2(2046.9999, 1746.0313)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_16pp4")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D19" type="CollisionShape2D" parent="." unique_id=501636056]
+position = Vector2(2046.9999, 1494)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_5od4l")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D21" type="CollisionShape2D" parent="." unique_id=2107876313]
+position = Vector2(2558, 1601.0313)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_4himb")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D26" type="CollisionShape2D" parent="." unique_id=460669300]
+position = Vector2(2561, 1302)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_4himb")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D27" type="CollisionShape2D" parent="." unique_id=839690572]
+position = Vector2(2560, 741.01556)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_fv7tb")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)
+
+[node name="CollisionShape2D29" type="CollisionShape2D" parent="." unique_id=469222381]
+position = Vector2(2876.9998, 871.50775)
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_1m5r5")
+debug_color = Color(0, 0.6, 0.7019608, 0.41960785)

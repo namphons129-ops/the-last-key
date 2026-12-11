@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Exports (the playable build lives on itch.io)
+/build/
+/export/
+*.pck
+*.exe
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store

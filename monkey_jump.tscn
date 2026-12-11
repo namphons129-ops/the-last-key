@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cyhfab5xlw62d"]
+
+[ext_resource type="Script" uid="uid://bio3qe3yuynwd" path="res://monkey_jump.gd" id="1_v1tli"]
+[ext_resource type="AudioStream" uid="uid://ecepc74sq7" path="res://Monkey audio.wav" id="2_24t51"]
+[ext_resource type="Texture2D" uid="uid://b5gkly5hx343" path="res://monkey.jpg" id="2_qntpb"]
+[ext_resource type="Texture2D" uid="uid://q4wiu7fpd8u4" path="res://monkey_glitch.jpg" id="3_53t24"]
+
+[node name="Monkey_jump" type="CanvasLayer" unique_id=326197781]
+layer = 100
+visible = false
+script = ExtResource("1_v1tli")
+normal_img = ExtResource("2_qntpb")
+glitch_img = ExtResource("3_53t24")
+
+[node name="Picture" type="TextureRect" parent="." unique_id=1281111127]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=1966666639]
+stream = ExtResource("2_24t51")

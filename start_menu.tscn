@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://4mjpe42i5l58"]
+
+[ext_resource type="Texture2D" uid="uid://bis5mhqq2vgjv" path="res://start_screen.jpg" id="1_jwbto"]
+
+[sub_resource type="GDScript" id="GDScript_ia0g5"]
+script/source = "extends Control
+
+func _ready() -> void:
+	# Link the button clicks to the functions below
+	$StartButton.pressed.connect(_on_start_pressed)
+	$ExitButton.pressed.connect(_on_exit_pressed)
+
+func _on_start_pressed() -> void:
+	# Switch to your main gameplay scene
+	get_tree().change_scene_to_file(\"res://node_2d.tscn\")
+
+func _on_exit_pressed() -> void:
+	# Closes the game on PC
+	get_tree().quit()
+"
+
+[node name="start menu" type="Control" unique_id=1273976862]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -58.0
+offset_bottom = -58.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_ia0g5")
+
+[node name="Label" type="Label" parent="." unique_id=1312155391]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=500083416]
+layout_mode = 0
+offset_left = -486.0
+offset_top = -149.0
+offset_right = 1677.0
+offset_bottom = 951.0
+texture = ExtResource("1_jwbto")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="StartButton" type="Button" parent="." unique_id=464834382]
+layout_mode = 0
+offset_left = 308.0
+offset_top = 127.0
+offset_right = 894.0
+offset_bottom = 334.0
+flat = true
+
+[node name="ExitButton" type="Button" parent="." unique_id=231596136]
+layout_mode = 0
+offset_left = 274.0
+offset_top = 460.0
+offset_right = 894.0
+offset_bottom = 646.0
+flat = true
+
+[connection signal="pressed" from="StartButton" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_button_pressed"]

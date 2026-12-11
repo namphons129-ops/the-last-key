@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cf3e8wmi7dttn"]
+
+[ext_resource type="Script" uid="uid://dypgb2r5rmjhl" path="res://gameover_screen.gd" id="1_ylo8f"]
+[ext_resource type="Texture2D" uid="uid://bk37lo0ms1gls" path="res://gameover_screen.jpg" id="2_n21ur"]
+
+[node name="gameover_screen" type="Control" unique_id=1584882584]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ylo8f")
+
+[node name="Label" type="Label" parent="." unique_id=831581996]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "You died"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=725054488]
+layout_mode = 0
+offset_left = -242.0
+offset_top = -15.0
+offset_right = 1491.0
+offset_bottom = 779.0
+texture = ExtResource("2_n21ur")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="Timer" type="Timer" parent="." unique_id=1205436611]
+wait_time = 4.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

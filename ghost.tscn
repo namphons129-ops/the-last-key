@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bb0brbg35c7x5"]
+
+[ext_resource type="Script" uid="uid://bk0yjhuj1bixe" path="res://ghost.gd" id="1_6attn"]
+[ext_resource type="Texture2D" uid="uid://y1y42yhkf4ep" path="res://shadow_figure.png" id="1_v5pp4"]
+[ext_resource type="AudioStream" uid="uid://nw7hj1ugvr6r" path="res://Chase audio.mp3" id="3_obmiq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rxpfi"]
+size = Vector2(14, 27.5)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nkpaq"]
+radius = 167.33467
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nkpaq"]
+size = Vector2(16, 29.333336)
+
+[node name="ghost" type="CharacterBody2D" unique_id=1565934127]
+scale = Vector2(1.5, 1.5)
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_6attn")
+attack_cooldown = 3.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1560805]
+texture = ExtResource("1_v5pp4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1851173243]
+shape = SubResource("RectangleShape2D_rxpfi")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=393717184]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=61659983]
+shape = SubResource("CircleShape2D_nkpaq")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1276132840]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1041740196]
+shape = SubResource("RectangleShape2D_nkpaq")
+
+[node name="Timer" type="Timer" parent="." unique_id=1513623893]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=738644572]
+stream = ExtResource("3_obmiq")
+autoplay = true
+max_distance = 400.0
+
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]

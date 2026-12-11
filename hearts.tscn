@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://co8bxu2nojfn6"]
+
+[ext_resource type="Texture2D" uid="uid://cfyypm0tw7i8" path="res://icon.svg" id="1_qbydv"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1122716854]
+
+[node name="heartsContainer" type="HBoxContainer" parent="." unique_id=401865139]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="heart1" type="TextureRect" parent="heartsContainer" unique_id=558041341]
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("1_qbydv")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="heart2" type="TextureRect" parent="heartsContainer" unique_id=1806023576]
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("1_qbydv")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="heart3" type="TextureRect" parent="heartsContainer" unique_id=27965690]
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("1_qbydv")
+expand_mode = 3
+stretch_mode = 5

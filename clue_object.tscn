@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dde46uqk06y1e"]
+
+[ext_resource type="Script" uid="uid://dtiw2wtlqmmb2" path="res://clue_object.gd" id="1_w2krf"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ekd18"]
+radius = 43.68066
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w2krf"]
+bg_color = Color(0.38193905, 0.06310652, 0.12246307, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qgxp6"]
+bg_color = Color(0.3529412, 0.05882353, 0.05882353, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="ClueObject" type="Area2D" unique_id=1647144562]
+script = ExtResource("1_w2krf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1772472673]
+shape = SubResource("CircleShape2D_ekd18")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1704056129]
+
+[node name="MessagePanel" type="PanelContainer" parent="CanvasLayer" unique_id=155287453]
+custom_minimum_size = Vector2(800, 130)
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_w2krf")
+
+[node name="MessageLabel" type="Label" parent="CanvasLayer/MessagePanel" unique_id=548799010]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ClueButton" type="Button" parent="." unique_id=1293834642]
+custom_minimum_size = Vector2(0, -80)
+offset_left = 30.0
+offset_top = -20.0
+offset_right = 112.50403
+offset_bottom = 66.487976
+theme_override_colors/icon_normal_color = Color(0.8132577, 0.8132577, 0.81325763, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_qgxp6")
+text = "Clue"

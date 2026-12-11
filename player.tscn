@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dywnomfd31wb2"]
+
+[ext_resource type="Script" uid="uid://b7kexgldrvh6l" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://dkkr3rededcp8" path="res://player.png" id="2_onrkg"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sweqy"]
+height = 25.25
+
+[sub_resource type="Gradient" id="Gradient_onrkg"]
+offsets = PackedFloat32Array(0.5188679, 0.8113208, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.27752772, 0.27752775, 0.27752766, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_onrkg"]
+gradient = SubResource("Gradient_onrkg")
+width = 70
+height = 70
+use_hdr = true
+fill = 1
+fill_from = Vector2(0.5029412, 0.4779412)
+fill_to = Vector2(0.9117647, 0.15441176)
+
+[node name="player" type="CharacterBody2D" unique_id=1970087471 node_paths=PackedStringArray("hearts") groups=["player"]]
+script = ExtResource("1_onrkg")
+hearts = [null, null, null]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2132930239 groups=["player"]]
+texture_filter = 1
+scale = Vector2(2.938, 2.938)
+texture = ExtResource("2_onrkg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1323663410 groups=["player"]]
+scale = Vector2(2, 2)
+shape = SubResource("CapsuleShape2D_sweqy")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1667670867 groups=["player"]]
+zoom = Vector2(2.2, 2.2)
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1205551179]
+position = Vector2(0, -1.9999962)
+scale = Vector2(1.313, 1.313)
+texture = SubResource("GradientTexture2D_onrkg")
+texture_scale = 4.0
