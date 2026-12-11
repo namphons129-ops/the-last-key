@@ -46,7 +46,7 @@ AI tools assisted with parts of the code and graphics, as disclosed on the itch.
 ## Team
 
 - **nnaamphonn** (Manassanan Sotanapun): project manager, gameplay programming
-- **fahjung**: [role]
-- **Anton_11**: [role]
-- **kyphyu**: [role]
-- **borbua**: [role]
+- **fahjung**: gameplay programming
+- **Anton_11**: art, gameplay programming
+- **kyphyu**: gameplay programming
+- **borbua**: art
