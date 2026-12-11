@@ -6,7 +6,8 @@ A 2D top-down horror prototype made in **Godot 4.7** for the **GRDC Prototype Ja
 
 **▶ [Play it in your browser on itch.io](https://nnaamphonn.itch.io/the-last-key)**
 
-![Gameplay](docs/gameplay.gif)
+![Uploading image.png…]()
+
 <!-- Add a short gameplay GIF or screenshot at docs/gameplay.gif -->
 
 ## Gameplay
