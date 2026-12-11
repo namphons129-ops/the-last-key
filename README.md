@@ -26,7 +26,7 @@ A 2D top-down horror prototype made in **Godot 4.7** for the **GRDC Prototype Ja
 I was the **project manager and a programmer** on a team of five:
 
 - Coordinated the team's progress and integrated everyone's art, levels and code into one consistent build
-- Programmed core mechanics from scratch in GDScript:
+- Assisted the programming of the core mechanics from scratch in GDScript:
   - **Player movement**
   - **Dynamic lighting**: the scene is darkened and a light attached to the player reveals only the area around them
   - **Key collection**: each key updates the on-screen key icons and a popup, and the exit door unlocks only after all 3 are found
