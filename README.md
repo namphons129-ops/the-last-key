@@ -50,4 +50,4 @@ AI tools assisted with parts of the code and graphics, as disclosed on the itch.
 - **fahjung**: gameplay programming
 - **Anton_11**: art, gameplay programming
 - **kyphyu**: gameplay programming
-- **borbua**: art
+- **borbua**: art, sfx
